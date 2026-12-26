@@ -69,10 +69,11 @@ export default function Portfolio() {
   const skills = [
     { name: 'React', level: 80, color: 'from-blue-500 to-cyan-500' },
     { name: 'Flutter', level: 90, color: 'from-blue-600 to-blue-400' },
-    { name: 'Angular', level: 80, color: 'from-purple-600 to-purple-400' },
     { name: 'Typescript', level: 85, color: 'from-green-600 to-green-400' },
     { name: 'Dart', level: 80, color: 'from-yellow-500 to-yellow-300' },
-    { name: 'Flutter BLOC', level: 85, color: 'from-purple-500 to-pink-500' },
+    { name: 'Node', level: 30, color: 'from-blue-500 to-blue-300' },
+    { name: 'FastApi', level: 20, color: 'from-yellow-500 to-yellow-300' },
+  
   ];
 
   const projects = [
@@ -245,19 +246,19 @@ The result is a realistic, production-shaped reference implementation of hospita
 
             <div className="flex flex-col sm:flex-row gap-4">
               <Button
-                onClick={() => scrollToSection('contact')}
+                onClick={() => scrollToSection('projects')}
                 className="bg-emerald-500 hover:bg-emerald-600 text-black font-semibold px-8 py-4 text-lg rounded-full transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-emerald-500/25"
               >
-                LET'S CHAT!
+                View My Work!
               </Button>
-              <Button
+              {/* <Button
                 onClick={() => scrollToSection('projects')}
                 className="bg-black-500 text-white font-semibold px-8 py-4 text-lg rounded-full transition-all duration-300 hover:scale-105 hover:shadow-lg
                 border border-emerald-600
                 "
               >
                 View My Work
-              </Button>
+              </Button> */}
             </div>
           </div>
 
@@ -267,18 +268,18 @@ The result is a realistic, production-shaped reference implementation of hospita
                 <img
                   src={RoyImage}
                   alt="Developer"
-                  className="h-full object-cover rounded-2xl lg:w-96 lg:h-96"
+                  className="h-full object-cover  lg:w-96 lg:h-96"
                 />
               </div>
             </div>
 
             {/* Floating Tech Icons */}
-            <div className="absolute top-5 right-1 w-[80px] h-[80px] bg-red-500/10 backdrop-blur-sm border border-red-500/20 rounded-2xl flex items-center justify-center animate-float">
+            {/* <div className="absolute top-5 right-1 w-[80px] h-[80px] bg-red-500/10 backdrop-blur-sm border border-red-500/20 rounded-2xl flex items-center justify-center animate-float">
               <div className="text-red-400 font-bold text-xl">
                 <img src={Angular1} alt="" />
               </div>
-            </div>
-            <div className="absolute bottom-1  left-0 md:left-11  w-[80px] h-[80px] bg-blue-500/10  backdrop-blur-sm border border-blue-500/10  rounded-2xl flex items-center justify-center animate-float-delayed">
+            </div> */}
+            <div className="absolute bottom-1  left-0 md:left-12  w-[90px] h-[80px] bg-blue-500/10  backdrop-blur-sm border border-blue-500/10  rounded-2xl flex items-center justify-center animate-float-delayed">
               <div className="text-emerald-400 font-bold text-lg">
                 <img src={React1} alt="" />
               </div>
@@ -663,8 +664,8 @@ The result is a realistic, production-shaped reference implementation of hospita
                 </Button>
               </div>
             </div>
-            <CardSection />
-            {/*----*/}
+            {/* <CardSection /> */}
+          
           </div>
         </div>
       </section>
@@ -673,7 +674,7 @@ The result is a realistic, production-shaped reference implementation of hospita
       <footer className="relative px-8 py-12 lg:px-16 border-t border-gray-800/50">
         <div className="max-w-7xl mx-auto text-center">
           <div className="text-gray-500 text-sm font-light">
-            © 2025 Roy P A. All rights reserved. Made with ❤️ and lots of ☕
+            © 2026 Roy P A. All rights reserved. Made with ❤️ and lots of ☕
           </div>
         </div>
       </footer>
